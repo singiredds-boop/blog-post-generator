@@ -1,0 +1,8 @@
+langchain
+openai
+streamlit
+pandas
+jupyter
+matplotlib
+numpy
+pandas
